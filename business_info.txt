@@ -1,0 +1,20 @@
+Business Name: Jay Food Restaurant
+Location: Rajkot, Gujarat, India
+Business Type: Restaurant
+
+Products and Prices:
+1. Pizza - Rs. 180
+2. Burger - Rs. 100
+3. Sandwich - Rs. 80
+4. Cold Coffee - Rs. 90
+
+Business Challenges:
+1. Low customer visits on weekdays.
+2. Limited social media marketing.
+3. Difficulty in tracking popular products.
+
+Business Goal:
+Increase customer visits and improve monthly sales.
+
+Notes:
+This is sample business information prepared for demonstrating an MCP Filesystem server.

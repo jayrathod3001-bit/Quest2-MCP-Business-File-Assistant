@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "business-files": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@modelcontextprotocol/server-filesystem",
+        "C:\\Users\\MB540WS\\OneDrive\\Desktop\\MCP-Business-Data"
+      ]
+    }
+  }
+}
